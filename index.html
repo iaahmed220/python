@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ilias Ahmed | Web Developer</title>
+  <meta name="description" content="Portfolio of Ilias Ahmed, web developer.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-200 antialiased">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-40 border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-950/80 backdrop-blur">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#home" class="text-xl font-extrabold">Ilias<span class="text-sky-500">.dev</span></a>
+      <div class="hidden md:flex gap-8 font-medium">
+        <a href="#home" class="nav-link hover:text-sky-500">Home</a>
+        <a href="#about" class="nav-link hover:text-sky-500">About</a>
+        <a href="#projects" class="nav-link hover:text-sky-500">Projects</a>
+        <a href="#gallery" class="nav-link hover:text-sky-500">Gallery</a>
+        <a href="#contact" class="nav-link hover:text-sky-500">Contact</a>
+      </div>
+      <div class="flex gap-2">
+        <button id="themeBtn" class="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 text-sm">Theme</button>
+        <button id="menuBtn" class="md:hidden px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 text-sm" aria-expanded="false">Menu</button>
+      </div>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 space-y-3 font-medium">
+      <a href="#home" class="nav-link block">Home</a>
+      <a href="#about" class="nav-link block">About</a>
+      <a href="#projects" class="nav-link block">Projects</a>
+      <a href="#gallery" class="nav-link block">Gallery</a>
+      <a href="#contact" class="nav-link block">Contact</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 min-h-[75vh]">
+
+    <!-- HOME -->
+    <section data-page="home" class="py-20 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <p class="text-sky-500 font-semibold mb-3">Hello, I am</p>
+        <h1 class="text-5xl md:text-6xl font-extrabold mb-4">Ilias Ahmed</h1>
+        <h2 class="text-2xl font-semibold text-slate-500 dark:text-slate-400 mb-6">Web Developer</h2>
+        <p class="text-lg mb-8">I build clean, fast and responsive websites that work well on every screen.</p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#projects" class="px-6 py-3 rounded-xl bg-sky-500 text-white font-semibold hover:bg-sky-600 transition">View Projects</a>
+          <a href="#contact" class="px-6 py-3 rounded-xl border border-sky-500 text-sky-500 font-semibold hover:bg-sky-500 hover:text-white transition">Hire Me</a>
+        </div>
+      </div>
+      <!-- Replace this box with your photo: <img src="photo.jpg" alt="Ilias Ahmed" class="..."> -->
+      <div class="mx-auto w-64 h-64 md:w-80 md:h-80 rounded-full bg-gradient-to-br from-sky-400 to-indigo-600 flex items-center justify-center text-white text-7xl font-extrabold shadow-2xl">IA</div>
+    </section>
+
+    <!-- ABOUT -->
+    <section data-page="about" class="hidden py-16">
+      <h2 class="text-4xl font-bold mb-6">About Me</h2>
+      <p class="text-lg max-w-3xl mb-10">I am Ilias Ahmed, a web developer. I enjoy turning ideas into simple, useful and good-looking websites. I focus on responsive design, readable code and a smooth user experience.</p>
+      <h3 class="text-2xl font-semibold mb-4">My Skills</h3>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <!-- Edit this list to match your real skills -->
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 shadow font-semibold">HTML5</div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 shadow font-semibold">CSS3</div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 shadow font-semibold">JavaScript</div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 shadow font-semibold">Tailwind CSS</div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 shadow font-semibold">Responsive Design</div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 shadow font-semibold">Git</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS (sample projects: replace with your own) -->
+    <section data-page="projects" class="hidden py-16">
+      <h2 class="text-4xl font-bold mb-8">Projects</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="rounded-2xl overflow-hidden bg-white dark:bg-slate-900 shadow hover:-translate-y-1 transition">
+          <div class="h-40 bg-gradient-to-br from-sky-400 to-blue-600"></div>
+          <div class="p-5">
+            <h3 class="text-xl font-semibold mb-2">Online Shop</h3>
+            <p class="mb-4">Sample project: product list, cart and checkout design.</p>
+            <a href="#projects" class="text-sky-500 font-semibold">Add your link</a>
+          </div>
+        </article>
+        <article class="rounded-2xl overflow-hidden bg-white dark:bg-slate-900 shadow hover:-translate-y-1 transition">
+          <div class="h-40 bg-gradient-to-br from-emerald-400 to-teal-600"></div>
+          <div class="p-5">
+            <h3 class="text-xl font-semibold mb-2">Business Website</h3>
+            <p class="mb-4">Sample project: responsive company landing page.</p>
+            <a href="#projects" class="text-sky-500 font-semibold">Add your link</a>
+          </div>
+        </article>
+        <article class="rounded-2xl overflow-hidden bg-white dark:bg-slate-900 shadow hover:-translate-y-1 transition">
+          <div class="h-40 bg-gradient-to-br from-fuchsia-400 to-purple-600"></div>
+          <div class="p-5">
+            <h3 class="text-xl font-semibold mb-2">Blog Platform</h3>
+            <p class="mb-4">Sample project: simple and readable blog layout.</p>
+            <a href="#projects" class="text-sky-500 font-semibold">Add your link</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section data-page="gallery" class="hidden py-16">
+      <h2 class="text-4xl font-bold mb-2">Gallery</h2>
+      <p class="mb-8">Click a picture to view it larger.</p>
+      <div id="galleryGrid" class="grid grid-cols-2 md:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section data-page="contact" class="hidden py-16">
+      <h2 class="text-4xl font-bold mb-8">Contact Me</h2>
+      <div class="grid md:grid-cols-2 gap-10">
+        <div class="space-y-4 text-lg">
+          <p>Have a project in mind? Send me a message.</p>
+          <!-- Change these details -->
+          <p><strong>Email:</strong> your-email@example.com</p>
+          <p><strong>Phone:</strong> your phone number</p>
+          <p><strong>Location:</strong> your city</p>
+        </div>
+        <form id="contactForm" class="space-y-4 p-6 rounded-2xl bg-white dark:bg-slate-900 shadow">
+          <input name="name" required placeholder="Your name" aria-label="Your name" class="w-full p-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-transparent">
+          <input name="email" type="email" required placeholder="Your email" aria-label="Your email" class="w-full p-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-transparent">
+          <textarea name="message" rows="5" required placeholder="Your message" aria-label="Your message" class="w-full p-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-transparent"></textarea>
+          <button class="w-full py-3 rounded-lg bg-sky-500 text-white font-semibold hover:bg-sky-600">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-6 text-center text-sm">
+    © <span id="year"></span> Ilias Ahmed. All rights reserved.
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/80 items-center justify-center p-6 cursor-pointer">
+    <div id="lightboxContent" class="w-full max-w-3xl aspect-video rounded-2xl overflow-hidden"></div>
+  </div>
+
+  <script>
+    const $ = id => document.getElementById(id);
+    const MY_EMAIL = 'your-email@example.com'; // change this
+
+    // Page switching
+    const pages = document.querySelectorAll('[data-page]');
+    function showPage() {
+      let name = location.hash.slice(1) || 'home';
+      if (![...pages].some(p => p.dataset.page === name)) name = 'home';
+      pages.forEach(p => p.classList.toggle('hidden', p.dataset.page !== name));
+      document.querySelectorAll('.nav-link').forEach(a =>
+        a.classList.toggle('text-sky-500', a.getAttribute('href') === '#' + name));
+      $('mobileMenu').classList.add('hidden');
+      $('menuBtn').setAttribute('aria-expanded', 'false');
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+    window.addEventListener('hashchange', showPage);
+    showPage();
+
+    // Mobile menu and dark mode
+    $('menuBtn').onclick = () => {
+      const hidden = $('mobileMenu').classList.toggle('hidden');
+      $('menuBtn').setAttribute('aria-expanded', String(!hidden));
+    };
+    $('themeBtn').onclick = () => document.documentElement.classList.toggle('dark');
+
+    // Gallery: to use real photos, put file paths here, e.g. 'images/photo1.jpg'
+    const photos = ['', '', '', '', '', ''];
+    const colors = ['from-sky-400 to-blue-600', 'from-emerald-400 to-teal-600', 'from-fuchsia-400 to-purple-600',
+                    'from-amber-400 to-orange-600', 'from-rose-400 to-red-600', 'from-indigo-400 to-slate-700'];
+    photos.forEach((src, i) => {
+      const item = document.createElement('button');
+      item.className = 'aspect-square rounded-2xl overflow-hidden hover:scale-105 transition';
+      item.innerHTML = src
+        ? `<img src="${src}" alt="Gallery photo ${i + 1}" class="w-full h-full object-cover">`
+        : `<div class="w-full h-full bg-gradient-to-br ${colors[i]} flex items-center justify-center text-white text-xl font-bold">Photo ${i + 1}</div>`;
+      item.onclick = () => {
+        $('lightboxContent').innerHTML = item.innerHTML;
+        $('lightbox').classList.replace('hidden', 'flex');
+      };
+      $('galleryGrid').appendChild(item);
+    });
+    const closeBox = () => $('lightbox').classList.replace('flex', 'hidden');
+    $('lightbox').onclick = closeBox;
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeBox(); });
+
+    // Contact form opens the visitor's email app
+    $('contactForm').onsubmit = e => {
+      e.preventDefault();
+      const f = new FormData(e.target);
+      const subject = encodeURIComponent('Portfolio message from ' + f.get('name'));
+      const body = encodeURIComponent(f.get('message') + '\n\nReply to: ' + f.get('email'));
+      location.href = `mailto:${MY_EMAIL}?subject=${subject}&body=${body}`;
+    };
+
+    $('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
